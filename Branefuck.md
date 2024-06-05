@@ -2,7 +2,7 @@
 Branefuck is a modification of the esoteric programming language [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck). In Endless Void, Add statues can run Branefuck programs to, at the moment, determine when to destroy themselves. In the future they might be able to do other stuff before destroying themselves, like moving.
 
 ## Usage
-Each Add statue runs its Branefuck program runs every frame, with given inputs and a destroy value. Once the program returns a value that matches the user's selected destroy value, the Add statue gets destroyed. See more on returning in the next section.
+Each Add statue runs its Branefuck program runs every frame, with given inputs and a destroy value. Once the program returns a value that matches the user's set destroy value, the Add statue gets destroyed. See more on returning in the next section.
 
 ## Differences from Brainfuck
 - You have exactly 23 cells
