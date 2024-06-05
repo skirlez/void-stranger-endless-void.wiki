@@ -45,7 +45,7 @@ egg_count
 Additionally, here are some very funny global variables you can use as input, from Endless Void and from vanilla.
 ```
 s_g_pal (palette index)
-mouse_right_pressed
+mouse_right_held
 stranger (current player character)
 ```
 ## Examples of Usage
