@@ -10,7 +10,7 @@ Each Add statue runs its Branefuck program runs every frame, with given inputs a
 - The `,` input command has been removed, and instead inputs are given through the Add statue's UI
 - The `.` output command terminates the program immediately and returns the value in the current cell.
 - You can write a number after commands where it makes sense to, to run them that amount of times. For example, `+5` is the same as `+++++`.
-- New command: `?`. This command gets the sign (1 if positive, 0 if 0, -1 if negative) of the current cell's number, and puts that in the cell instead.
+- New command: `?`. This command gets the sign of the current cell's number (1 if positive, 0 if 0, -1 if negative), and puts that value in the cell instead.
 
 ## Input variables
 The input and destroy value fields also accept any global variable the game holds. You need to use a tool like UndertaleModTool to find vanilla ones, opening the game up to search for them. Endless Void introduces some new global variables that could be useful for this feature, which I will list here:
