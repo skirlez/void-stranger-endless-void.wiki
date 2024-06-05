@@ -1,0 +1,56 @@
+# Branefuck
+Branefuck is a modification of the esoteric programming language [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck). In Endless Void, Add statues can run Branefuck programs to, at the moment, determine when to destroy themselves. In the future they might be able to do other stuff before destroying themselves, like moving.
+
+## Usage
+Each Add statue runs its Branefuck program runs every frame, with given inputs and a destroy value. Once the program returns a value that matches the user's selected destroy value, the Add statue gets destroyed. See more on returning in the next section.
+
+## Differences from Brainfuck
+- You have exactly 23 cells
+- Each cell holds a signed 64 bit integer
+- The `,` input command has been removed, and instead inputs are given through the Add statue's UI
+- The `.` output command terminates the program immediately and returns the value in the current cell.
+- You can write a number after commands where it makes sense to, to run them that amount of times. For example, `+5` is the same as `+++++`.
+- New command: `?`. This command gets the sign (1 if positive, 0 if 0, -1 if negative) of the current cell's number, and puts that in the cell instead.
+
+## Input variables
+The input and destroy value fields also accept any global variable the game holds. You need to use a tool like UndertaleModTool to find vanilla ones, opening the game up to search for them. Endless Void introduces some new global variables that could be useful for this feature, which I will list here:
+```
+leech_count
+maggot_count
+beaver_count
+smile_count
+eye_count
+mimic_count
+octahedron_count
+spider_count
+orb_count
+scaredeer_count
+
+player_x (from 0 - 13)
+player_y (from 0 - 8)
+
+editor_time (increases by 1 every frame from when you boot the game)
+
+add_count
+mon_count
+tan_count
+lev_count
+eus_count
+bee_count
+gor_count
+cif_count
+jukebox_count
+egg_count
+```
+Additionally, here are some very funny global variables you can use as input, from Endless Void and from vanilla.
+```
+palette
+mouse_right_pressed
+stranger (current player character)
+```
+## Examples of Usage
+With destroy value set to 1, the first input set to `leech_count` and the second input set to any number, this Branefuck program:
+```
+[->-<]>?.
+```
+will cause the Add statue to explode if there are less than (second input) leeches.
