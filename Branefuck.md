@@ -54,3 +54,8 @@ With destroy value set to 1, the first input set to `leech_count` and the second
 [->-<]>?.
 ```
 will cause the Add statue to explode if there are less than (second input) leeches.
+
+## Notes
+- If the program reaches the end without a `.`, it will still return the current cell. So you technically don't need it if it's at the end.
+- If the program runs for too long (100,000 commands), the add statue will be destroyed
+- If the program reaches a loop command ("[" or "]") that does not have a counterpart, the add statue will be destroyed
