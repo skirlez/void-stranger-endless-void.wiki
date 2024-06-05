@@ -57,5 +57,5 @@ will cause the Add statue to explode if there are less than (second input) leech
 
 ## Notes
 - If the program reaches the end without a `.`, it will still return the current cell. So you technically don't need it if it's at the end.
-- If the program runs for too long (100,000 commands), the Add statue will be destroyed.
+- If the program runs for too long (100,000 commands executed), the Add statue will be destroyed.
 - If the program reaches a loop command (`[` or `]`) that does not have a counterpart, the Add statue will be destroyed.
