@@ -55,6 +55,11 @@ With destroy value set to 1, the first input set to `leech_count` and the second
 ```
 will cause the Add statue to explode if there are less than (second input) leeches.
 
+The program decrements both cells until the first cell reaches 0 (`[->-<]`).
+Once it's done, it moves to the second cell, runs the sign operation on it, and returns that sign. (`>?.`).
+if the second cell was smaller than or equal to the first cell, the sign of the second cell will be either -1 or 0, and the statue won't be destroyed.
+Only if the second cell was initially bigger than the first cell, the sign will be 1, and the statue will be destroyed.
+
 ## Notes
 - If the program reaches the end without a `.`, it will still return the current cell. So you technically don't need it if it's at the end.
 - If the program reaches a character it doesn't know what to do with, like a `[` followed by a number like `3`, it will just skip the character.
