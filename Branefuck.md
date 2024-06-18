@@ -1,5 +1,5 @@
 # Branefuck
-Branefuck is a modification of the esoteric programming language [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck). In Endless Void, Add statues can run Branefuck programs to, at the moment, determine when to destroy themselves. In the future they might be able to do other stuff before destroying themselves, like moving.
+Branefuck is a modified version of the esoteric programming language [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck). In Endless Void, Add statues can run Branefuck programs to, at the moment, determine when to destroy themselves. In the future they might be able to do other stuff before destroying themselves, like moving.
 
 ## Usage
 Each Add statue runs its Branefuck program runs every frame, with given inputs and a destroy value. Once the program returns a value that matches the user's set destroy value, the Add statue gets destroyed. See more on returning in the next section.
@@ -57,5 +57,6 @@ will cause the Add statue to explode if there are less than (second input) leech
 
 ## Notes
 - If the program reaches the end without a `.`, it will still return the current cell. So you technically don't need it if it's at the end.
+- If the program reaches a character it doesn't know what to do with, like a `[` followed by a number like `3`, it will just skip the character.
 - If the program runs for too long (100,000 commands executed), the Add statue will be destroyed.
 - If the program reaches a loop command (`[` or `]`) that does not have a counterpart, the Add statue will be destroyed.
