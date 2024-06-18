@@ -57,7 +57,7 @@ will cause the Add statue to explode if there are less than (second input) leech
 
 The program decrements both cells until the first cell reaches 0 (`[->-<]`).
 Once it's done, it moves to the second cell, runs the sign operation on it, and returns that sign. (`>?.`).
-if the second cell was smaller than or equal to the first cell, the sign of the second cell will be either -1 or 0, and the statue won't be destroyed.
+If the second cell was smaller than or equal to the first cell, the sign of the second cell will be either -1 or 0, and the statue won't be destroyed.
 Only if the second cell was initially bigger than the first cell, the sign will be 1, and the statue will be destroyed.
 
 ## Notes
