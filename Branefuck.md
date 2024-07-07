@@ -26,8 +26,6 @@ spider_count
 orb_count
 scaredeer_count
 
-NOTE: values suffixed with _x are between 0 and 13, values suffixed with _y are between 0 and 8
-
 player_x 
 player_y 
 
@@ -59,6 +57,7 @@ s_g_pal (palette index)
 mouse_right_held
 stranger (current player character)
 ```
+NOTE: values suffixed with _x are between 0 and 13, values suffixed with _y are between 0 and 8.
 ## Examples of Usage
 With destroy value set to 1, the first input set to `leech_count` and the second input set to any number, this Branefuck program:
 ```
