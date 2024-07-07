@@ -26,8 +26,19 @@ spider_count
 orb_count
 scaredeer_count
 
-player_x (from 0 - 13)
-player_y (from 0 - 8)
+NOTE: values suffixed with _x are between 0 and 13, values suffixed with _y are between 0 and 8
+
+player_x 
+player_y 
+
+add_current_x
+add_current_y
+
+death_x
+death_y
+death_count (number of times this player has died since they started playing this level)
+death_frames (number of frames since death animation started, or -1 if player is still alive)
+annoyance_count (number of times player has died in the exact same coordinates)
 
 editor_time (increases by 1 every frame from when you boot the game)
 
