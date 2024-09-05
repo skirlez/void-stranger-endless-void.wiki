@@ -40,6 +40,8 @@ annoyance_count (number of times player has died in the exact same coordinates)
 
 editor_time (increases by 1 every frame from when you boot the game)
 
+turn_frames (number of frames since last turn, you early return if it's not 0 to only execute on turns)
+
 add_count
 mon_count
 tan_count
