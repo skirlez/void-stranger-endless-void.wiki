@@ -7,7 +7,7 @@ All `.csx` scripts mentioned are in the `projectscripts/csx` folder.
 Make sure to run the .csx scripts without moving them.
 The scripts rely on their relative location to the rest of the project to find other folders for convenience reasons, so moving the files would break the scripts.
 
-The `.sh`/`.bat` scripts may be moved (along with `.variables.sh`/`.bat`)
+The `.sh`/`.bat` scripts may be moved (as long as `.variables.sh`/`.bat` is present with them)
 
 # Setup
 
