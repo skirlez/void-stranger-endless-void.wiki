@@ -26,7 +26,7 @@ Steps for developers on Windows
 Steps for developers on Linux
 - an Ubuntu build of GameMaker 2023.4.0.84 does seem to exist and function! The button for it on the release notes page is just missing, for some mysterious reason. Obtain it by changing the extension in macOS release link to `.deb` (or click [here](https://gms.yoyogames.com/GameMaker-2023.4.0.84.deb))
 - Download/Compile UndertaleModCli
-- Run `path_to_undertalemodcli_exe load path_to_void_stranger_data.win --scripts path_to_copier.csx`
+- Run `path/to/UndertaleModCli (the executable) load path/to/void_stranger/data.win --scripts path/to/copier.csx`
 
 Once you've followed these steps, you can already build and run the editor on its own inside GameMaker. You won't be able to play levels, but it is useful when developing the UI.
 
