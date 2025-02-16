@@ -44,7 +44,7 @@ This method takes a bit of time to set up, but it's a lot more ideal for develop
 
 Linux users should use the `.sh` scripts, and Windows users should use the `.bat` scripts.
 - Download/compile UndertaleModCli
-- Copy and rename `.variables.structure.sh`/`.bat` to `.variables.sh`/`.bat` (Running any of the .sh scripts does this for you automatically)
+- Copy and rename `.variables.structure.sh`/`.bat` to `.variables.sh`/`.bat` (Running any of the `.sh/.bat` scripts does this for you automatically)
 - Open `.variables.sh`/`.bat` (for editing) to fill the path variables
 
 You may now run `build_and_merge.sh`/`.bat`. Linux also has `clean_assets.sh` and `copy_assets.sh` (feel free to make a PR with Windows versions)
