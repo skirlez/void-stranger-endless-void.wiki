@@ -11,12 +11,7 @@ The `.sh`/`.bat` scripts may be moved (as long as `.variables.sh`/`.bat` is pres
 
 # Setup
 
-Endless Void targets [UndertaleModTool/UndertaleModCli Commit Hash 3112518](https://github.com/UnderminersTeam/UndertaleModTool/commit/3112518ecb93b6d68886412d2c910bb258ba710f).
-
-(Unfortunately we can't use the latest stable release...)
-
-You can download the artifacts [here](https://github.com/UnderminersTeam/UndertaleModTool/actions/runs/12875152957).
-Once they expire you will have to compile it yourself. (Instructions on their README, it's pretty straightforward.)
+Endless Void targets [UndertaleModTool/UndertaleModCli v0.7.0.0](https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.7.0.0).
 
 Steps for developers on Windows
 - Download and install GameMaker 2023.4.0.84 from GameMaker's legacy [release notes](https://gms.yoyogames.com/ReleaseNotes.html) page
@@ -25,7 +20,7 @@ Steps for developers on Windows
 
 Steps for developers on Linux
 - an Ubuntu build of GameMaker 2023.4.0.84 does seem to exist and function! The button for it on the release notes page is just missing, for some mysterious reason. Obtain it by changing the extension in macOS release link to `.deb` (or click [here](https://gms.yoyogames.com/GameMaker-2023.4.0.84.deb))
-- Download/Compile UndertaleModCli
+- Download UndertaleModCli
 - Run `path/to/UndertaleModCli (the executable) load path/to/void_stranger/data.win --scripts path/to/copier.csx`
 
 Once you've followed these steps, you can already build and run the editor on its own inside GameMaker. You won't be able to play levels, but it is useful when developing the UI.
@@ -43,7 +38,7 @@ If you are not going to be merging a lot, this might be ideal.
 This method takes a bit of time to set up, but it's a lot more ideal for development.
 
 Linux users should use the `.sh` scripts, and Windows users should use the `.bat` scripts.
-- Download/compile UndertaleModCli
+- Download UndertaleModCli
 - Copy and rename `.variables.structure.sh`/`.bat` to `.variables.sh`/`.bat` (Running any of the `.sh/.bat` scripts does this for you automatically)
 - Open `.variables.sh`/`.bat` (for editing) to fill the path variables
 
