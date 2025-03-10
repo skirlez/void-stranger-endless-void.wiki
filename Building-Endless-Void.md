@@ -15,7 +15,7 @@ Endless Void targets [UndertaleModTool/UndertaleModCli v0.7.0.0](https://github.
 
 Steps for developers on Windows
 - Download and install GameMaker 2023.4.0.84 from GameMaker's legacy [release notes](https://gms.yoyogames.com/ReleaseNotes.html) page
-- Download/Compile UndertaleModTool, open it and select Void Stranger's data.win
+- Download UndertaleModTool, open it and select Void Stranger's data.win
 - Run the `copier.csx` to copy all the required Void Stranger assets into the GameMaker project
 
 Steps for developers on Linux
