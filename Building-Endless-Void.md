@@ -15,11 +15,13 @@ Endless Void targets [UndertaleModTool/UndertaleModCli v0.7.0.0](https://github.
 
 Steps for developers on Windows
 - Download and install GameMaker 2023.4.0.84 from GameMaker's legacy [release notes](https://gms.yoyogames.com/ReleaseNotes.html) page
+- Clone this repository/find the Code button on the main page, press download ZIP and extract it
 - Download UndertaleModTool, open it and select Void Stranger's data.win
 - Run the `copier.csx` to copy all the required Void Stranger assets into the GameMaker project
 
 Steps for developers on Linux
-- an Ubuntu build of GameMaker 2023.4.0.84 does seem to exist and function! The button for it on the release notes page is just missing, for some mysterious reason. Obtain it by changing the extension in macOS release link to `.deb` (or click [here](https://gms.yoyogames.com/GameMaker-2023.4.0.84.deb))
+- an Ubuntu build of GameMaker 2023.4.0.84 does seem to exist and function! The button for it on the release notes page is just missing, for some mysterious reason. Obtain it by changing the extension in macOS release link to `.deb` (or click [here](https://gms.yoyogames.com/GameMaker-2023.4.0.84.deb)). Install this version
+- Clone this repository/find the Code button on the main page, press download ZIP and extract it
 - Download UndertaleModCli
 - Run `path/to/UndertaleModCli (the executable) load path/to/void_stranger/data.win --scripts path/to/copier.csx`
 
@@ -29,8 +31,9 @@ Once you've followed these steps, you can already build and run the editor on it
 
 ### Fast, simple method (Windows only)
 If you are not going to be merging a lot, this might be ideal.
-- Build the project as a .zip in GameMaker.
-- Copy the data.win to the `projectscripts` folder
+- Open the void-stranger-endless-void.yyp project in GameMaker
+- Build the project as a .zip
+- From the .zip, copy the data.win to the `projectscripts` folder
 - Open UndertaleModTool and select Void Stranger's data.win
 - Run the `merger.csx` script and save once it's done
 
