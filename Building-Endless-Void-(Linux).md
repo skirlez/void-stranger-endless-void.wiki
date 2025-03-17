@@ -20,7 +20,7 @@ An Ubuntu build of GameMaker 2023.4.0.84 does seem to exist and function! The bu
 - Run `copy_assets.sh` to copy required Void Stranger assets into Endless Void's project
 
 
-You may now run `build_and_merge.sh` to build Endless Void and merge it into Void Stranger. After the script is done running, simply launch it as you would normally. If you want to merge again after making a change, simply run the script again.
+You may now run `build_and_merge.sh` to build Endless Void and merge it into Void Stranger. After the script is done running, simply launch the game as you would normally. If you want to merge again after making a change, simply run the script again.
 
 You can now also build and run Endless Void on its own inside GameMaker. You won't be able to play levels, but it is useful when developing the UI.
 
