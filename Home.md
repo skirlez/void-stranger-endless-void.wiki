@@ -1,1 +1,1 @@
-Welcome!!!!
+Welcome!!!! This is my awesome wiki. It has awesome pages on the sidebar on the right.
