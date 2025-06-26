@@ -17,7 +17,8 @@ When you reach a Branefuck node, it will execute the program set by the user. On
 - The `.` output command terminates the program immediately and returns the value in the current cell.
 - You can write a number after commands where it makes sense to, to run them that amount of times. For example, `+5` is the same as `+++++`.
 - New command: `?`. This command gets the sign of the current cell's number (1 if positive, 0 if 0, -1 if negative), and puts that value in the cell instead.
-- New command: `#`. This command executes a function from a predefined list.
+- New command: `#`. See below.
+- New commands: `v` and `^`. See below.
 - Comments: `;`. Everything after this character will be ignored until the next line.
 
 ## The `,` command
@@ -63,6 +64,17 @@ Table of all functions:
 |mod|Returns the modulus of the first parameter with the second|2|The Modulus|Yes|
 |move|Moves the add statue depending on the parameter. 0 - right, 1 - up, 2 - left, 3 - down|1|None|No|
 |instance_position|First two parameters are x and y, third parameter is object index|3|Returns all instances with the provided object type|No|
+
+## Persistent and temporary memory
+Branefuck code is executed every frame. In order to store information between frames, you can use persistent memory.
+You can switch to and from persistent memory using the `^` and `v` commands.
+
+You can think of the persistent memory slots as existing "above" the temporary memory slots.
+When `^` is executed, you go up to those slots (maintaining the current slot position, i.e. `>>>^` will have you writing at the third persistent slot). When `v` is executed, you go back down to the temporary slots.
+
+An important quirk is that both commands will copy the current slot to the new memory. Meaning `+++^` will copy that 3 value to the first persistent memory slot, and likewise `^>+++v` will copy the 3 from the second persistent memory slot to the second temporary memory slot.
+
+Persistent memory persists across frames, even through deaths. In level packs, memory is not reset until the pack is finished, and is even written to your save file.
 
 ## Finding variable names
 In order to use the input command `,`, you need to know the names of the variables you want to use.
