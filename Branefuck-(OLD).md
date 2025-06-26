@@ -1,3 +1,7 @@
+## Warning
+This page is for Branefuck since before version 0.99.
+For the modern page, see https://github.com/Skirlez/void-stranger-endless-void/wiki/Branefuck
+
 # Branefuck
 Branefuck is a modified version of the esoteric programming language [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck). In Endless Void, Add statues can run Branefuck programs to, at the moment, determine when to destroy themselves. In the future they might be able to do other stuff before destroying themselves, like moving.
 
