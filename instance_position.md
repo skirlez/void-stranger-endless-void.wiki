@@ -1,3 +1,5 @@
+This page is about a [Branefuck](https://github.com/Skirlez/void-stranger-endless-void/wiki/Branefuck) function
+
 ## `instance_position`
 
 Parameters:
