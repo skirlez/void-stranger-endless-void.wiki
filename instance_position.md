@@ -1,0 +1,13 @@
+## `instance_position`
+
+Parameters:
+```bf
+[object index][y][x]
+                  ^
+```
+This function returns a list of all the objects belonging to an object index at position (x, y).
+
+Returns:
+```bf
+[ ][number_of_objects][first_object][second_object]...
+ ^
