@@ -43,7 +43,7 @@ Table of all prefixes:
 |s/self/id|Add statue instance|`,s:x,`|Reads statue X position|
 |t|Temporary add statue memory|`,t:0,`|Reads slot 0 from temporary memory|
 |p|Persistent add statue memory|`,p:0,`|Reads slot 0 from persistent memory
-|(object name)|Object index|`,obj_player,`|Reads player object index|
+|(asset name)|Object index|`,obj_player,`|Reads player object index|
 |(object name)|Nearest object of that type|`,obj_player:y,`|Reads player Y position|
 
 ## The `#` command
@@ -59,11 +59,11 @@ Table of all functions:
 |Function|Description|Parameters|Returns|Can be used by Branefuck node?|
 |-|-|-|-|-|
 |show|Displays current slot value|None|None|Yes|
-|mul|Multiplies the first parameter with the second|2|The Product|Yes|
-|div|Divides the first parameter with the second|2|The Quotient|Yes|
-|mod|Returns the modulus of the first parameter with the second|2|The Modulus|Yes|
+|mul|Multiplies the first parameter with the second|2|The Product|No|
+|div|Divides the first parameter with the second|2|The Quotient|No|
+|mod|Returns the modulus of the first parameter with the second|2|The Modulus|No|
 |move|Moves the add statue depending on the parameter. 0 - right, 1 - up, 2 - left, 3 - down|1|None|No|
-|instance_position|First two parameters are x and y, third parameter is object index|3|Returns all instances with the provided object type|No|
+|instance_position|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/instance_position)|3|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/instance_position)|No|
 
 ## Persistent and temporary memory
 Branefuck code is executed every frame. In order to store information between frames, you can use persistent memory.
