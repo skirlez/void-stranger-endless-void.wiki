@@ -112,8 +112,12 @@ death_frames (number of frames since death animation started, or -1 if player is
 annoyance_count (number of times player has died in the exact same coordinates)
 
 editor_time (increases by 1 every frame from when you boot the game)
+level_time (increases by 1 every frame from when you start the level, resets on death)
 
 turn_frames (number of frames since last turn, you early return if it's not 0 to only execute on turns)
+
+floor_count (regular & black floor counts)
+glass_count
 
 add_count
 mon_count
