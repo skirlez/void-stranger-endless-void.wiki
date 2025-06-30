@@ -129,6 +129,20 @@ gor_count
 cif_count
 jukebox_count
 egg_count
+
+has_memory
+has_wings
+has_sword
+	
+(all of these variable are for the same thing)
+has_super_rod
+has_stack_rod
+has_endless_void_rod
+has_hungry_rod
+	
+has_idol
+
+
 ```
 Additionally, here are some very funny global variables you can use as input, from Endless Void and from vanilla.
 ```
