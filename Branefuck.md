@@ -134,12 +134,12 @@ has_memory
 has_wings
 has_sword
 	
-(all of these variable are for the same thing)
 has_super_rod
 has_stack_rod
 has_endless_void_rod
 has_hungry_rod
-	
+(all 4 of these variables are for the same thing)
+
 has_idol
 
 
