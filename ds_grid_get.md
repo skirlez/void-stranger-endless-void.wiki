@@ -4,8 +4,8 @@ This page is about a [Branefuck](https://github.com/Skirlez/void-stranger-endles
 
 Parameters:
 ```bf
-[ds_grid handle][y][x]
-                    ^
+[y][x][ds_grid handle]
+              ^
 ```
 This function returns the value of the ds_grid at (x, y).
 
