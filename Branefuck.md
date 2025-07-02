@@ -99,6 +99,8 @@ spider_count
 orb_count
 scaredeer_count
 
+locust_count
+
 player_x 
 player_y 
 
