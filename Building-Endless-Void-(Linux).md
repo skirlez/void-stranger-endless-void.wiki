@@ -8,7 +8,7 @@ The `.sh` scripts may be moved (as long as `.variables.sh` is present with them)
 
 ## Setup
 
-Endless Void targets [UndertaleModTool/UndertaleModCli v0.7.0.0](https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.7.0.0).
+Endless Void targets [UndertaleModCli v0.7.0.0](https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.7.0.0).
 
 An Ubuntu build of GameMaker 2023.4.0.84 did used to exist - but has since been removed from GameMaker's release notes, alongside all other old Beta releases. I have it archived [here](https://github.com/Skirlez/gamemaker-ubuntu-archive/releases/tag/v2023.4.0.84).
 
