@@ -10,9 +10,9 @@ The `.sh` scripts may be moved (as long as `.variables.sh` is present with them)
 
 Endless Void targets [UndertaleModTool/UndertaleModCli v0.7.0.0](https://github.com/UnderminersTeam/UndertaleModTool/releases/tag/0.7.0.0).
 
-An Ubuntu build of GameMaker 2023.4.0.84 does seem to exist and function! The button for it on the release notes page is just missing, for some mysterious reason. Obtain it by changing the extension in macOS release link to `.deb` (or click [here](https://gms.yoyogames.com/GameMaker-2023.4.0.84.deb)). 
+An Ubuntu build of GameMaker 2023.4.0.84 did used to exist - but has since been removed from GameMaker's release notes, alongside all other old Beta releases. I have it archived [here](https://github.com/Skirlez/gamemaker-ubuntu-archive/releases/tag/v2023.4.0.84).
 
-- Install the version of GameMaker mentioned above
+- Install the version of GameMaker mentioned above. You may need to have an account for building to work.
 - Clone this repository/find the Code button on the main page, press download ZIP and extract it
 - Download UndertaleModCli
 - Copy and rename `.variables.structure.sh` to `.variables.sh` (Running any of the `.sh` scripts does this for you automatically)
