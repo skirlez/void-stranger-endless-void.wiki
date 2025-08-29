@@ -5,24 +5,24 @@ Every level has two layers: Tiles and objects.
 - Tiles are things like floors, walls and chests.
 - Objects are things like enemies, statues, and the player.
 
-There's no real rules for what layer a game object is assigned to, except the general guideline that objects are above the tiles.
+There's no real rules for what layer a game object is assigned to, except the general guideline that objects are things that are above tiles.
 
 <img width="896" height="576" alt="The Endless Void level editor in its default configuration. The level display is seen bottom right, tools to manipulate it are on the left, and object selection at the top." src="https://github.com/user-attachments/assets/63597e6c-6d30-4993-a3fd-a2371a48ab7d" />
+
+# Tools and Operations
 
 ## Tile/Object layer chooser
 <img width="166" height="172" alt="The Tile/Object layer chooser icon" src="https://github.com/user-attachments/assets/fc6cba12-affe-45f0-ba4d-cdba6d3230b1" />
 
-This icon switches between editing the tile layer and the object layer. Using it will also change the selection at the top of the UI to things you can place in the current layer.
+This button switches between editing the tile layer and the object layer. Using it will also change the selection at the top of the UI to things you can place in the current layer.
 
 **Hotkey: Shift**
-
 
 ## Placing Tiles/Objects
 You can place tiles or objects by simply choosing any from the top of the UI, and clicking on the level display.
 Additionally, right-clicking on the level display will allow you to place multiple of the tile or object at the same time.
+![placing](https://github.com/user-attachments/assets/5392ee14-4ae0-4cf5-b7aa-12a7455b0362)
 
-The player object is unique in that it can only be placed once.
-<img alt="A gif showcasing placing the player object" src="https://github.com/user-attachments/assets/ecb5061d-1e09-43ea-bba4-89719536b4de" />
 
 
 ## Eraser
@@ -53,5 +53,36 @@ Undos the last action taken. Goes back up to the last 250 actions.
 
 ## Trash
 I have no idea what this one does. You should check and see.
+
+
+# The Action Key
+The Action Key (bound to Z by default) can be used to change the properties of the tile or object that you are holding.
+
+For example: it can be used to change the direction leeches face:
+![action](https://github.com/user-attachments/assets/756cbd0e-5e63-471d-9817-7bde50842f2d)
+
+**It is important to not get confused on the fact that you only ever change the properties of the held tile or object.**
+**For it to be in the level, you have to place the tile or object, even if you picked or plucked it.**
+
+For most tiles and objects, what the action key performs does not require an explanation. This section will cover the ones that do.
+
+## Wall and Edge tiles
+For every wall tile, pressing the action key will bring up a menu where you may choose which variant of the wall you would like to choose.
+Edge tiles are simpler, and and will autotile around your wall tiles.
+
+## Secret Exits and Memory Crystals
+For both of these objects, pressing the action key opens a window where you can set an offset using the virtual D-Pad.
+The offset will make the object move by the amount you define when the level begins.
+The reason for this is so you can define a level where a secret exit or crystal is located on another object, like an enemy. 
+
+## Add Statue
+Documented on the [Branefuck page](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck).
+
+## Cif Statue
+
+Lamp
+
+<img width="187" height="105" alt="image" src="https://github.com/user-attachments/assets/306bf2ee-8f7c-4c73-9007-051e2f1062c1" />
+
 
 
