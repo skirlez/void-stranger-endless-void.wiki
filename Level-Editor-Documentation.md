@@ -7,7 +7,7 @@ Every level has two layers: Tiles and objects.
 
 There's no real rules for what layer a game object is assigned to, except the general guideline that objects are things that are above tiles.
 
-<img width="896" height="576" alt="The Endless Void level editor in its default configuration. The level display is seen bottom right, tools to manipulate it are on the left, and object selection at the top." src="https://github.com/user-attachments/assets/63597e6c-6d30-4993-a3fd-a2371a48ab7d" />
+<img alt="The Endless Void level editor in its default configuration. The level display is seen bottom right, tools to manipulate it are on the left, and object selection at the top." src="https://github.com/user-attachments/assets/63597e6c-6d30-4993-a3fd-a2371a48ab7d" />
 
 # Tools and Operations
 
