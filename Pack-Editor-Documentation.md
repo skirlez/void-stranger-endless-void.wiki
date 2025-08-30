@@ -2,7 +2,7 @@ This page exists for general documentation of the pack editor.
 
 The pack editor allows you to connect several "nodes" together. There are 12 node types, and by combining them you can make a level pack.
 
-<img width="1120" height="720" alt="The pack editor in its initial state. On the top are a set of tools, and below them is a canvas, with 4 connected nodes on it." src="https://github.com/user-attachments/assets/f20fdd2c-728d-415e-a13d-ef334ef43b77" />
+<img alt="The pack editor in its initial state. On the top are a set of tools, and below them is a canvas, with 4 connected nodes on it." src="https://github.com/user-attachments/assets/f20fdd2c-728d-415e-a13d-ef334ef43b77" />
 
 
 # Tools and Operations
