@@ -24,7 +24,6 @@ Additionally, right-clicking on the level display will allow you to place multip
 ![placing](https://github.com/user-attachments/assets/5392ee14-4ae0-4cf5-b7aa-12a7455b0362)
 
 
-
 ## Eraser
 You can remove tiles or objects by selecting the eraser and clicking on the level display. The eraser will only remove elements from the current layer.
 Right-clicking on the level display will allow you to erase multiple elements at once.
@@ -50,6 +49,12 @@ Exactly like the picker, but it deletes any tiles or objects it operates on. So 
 Undos the last action taken. Goes back up to the last 250 actions.
 
 **Hotkey: CTRL+Z**
+
+## Play button
+Allows you to immediately playtest your level. To leave the level, you can hover your mouse in the top left corner and a back button will appear. You can also press backspace instead.
+
+## Settings Gear
+Allows you to change the level's name, description, music, theme, and starting burdens. Also has the Save & Quit buttons.
 
 ## Trash
 I have no idea what this one does. You should check and see.
