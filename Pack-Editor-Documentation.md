@@ -54,7 +54,7 @@ To stop the playtest, leave like you would leave any level (Either by hovering t
 Allows you to set the pack's name, description, and **password brand**.
 
 The password brand is an anti-datamining measure of sorts - Players who obtain your pack must input this brand to view it in the pack editor.
-Of course, since it is stored in the pack, and thus on the player's computer (and since this project is open-source), there are many ways to circumvent it. But it's job is to be annoying enough of a hinderance so most people won't bother. If it didn't exist, the edit button would be a very accessible "find the solution to every meta puzzle in the pack" button.
+Of course, since it is stored in the pack, and thus on the player's computer (and since this project is open-source), there are many ways to circumvent it. But its job is to be an annoying enough hindrance so most people won't bother. If it didn't exist, the edit button would be a very accessible "find the solution to every meta puzzle in the pack" button.
 
 ## Void Radio
 \*Jukebox Statue Vinyl Scratch Sound\* <br>
