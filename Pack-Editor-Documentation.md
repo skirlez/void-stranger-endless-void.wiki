@@ -2,8 +2,18 @@ This page exists for general documentation of the pack editor.
 
 The pack editor allows you to connect several "nodes" together. There are 12 node types, and by combining them you can make a level pack.
 
-<img alt="The pack editor in its initial state. On the top are a set of tools, and below them is a canvas, with 4 connected nodes on it." src="https://github.com/user-attachments/assets/f20fdd2c-728d-415e-a13d-ef334ef43b77" />
+When playing a pack, you start at the root node and begin to traverse the pack.
+Each node does a different thing. Most nodes will perform their action and move you to the next node, though some are more complex than that.
 
+Level nodes are special because they will only traverse to the next node once you beat the level.
+
+<img src="https://github.com/user-attachments/assets/f20fdd2c-728d-415e-a13d-ef334ef43b77" />
+
+Here is the pack editor in its initial state. You can see 4 nodes connected:
+
+Root -> Music -> Level -> End
+
+When this pack is played, it will start at the root node, then move to music (which will play the track the node is configured to play), then move to the level node. It will stay on the level node until you beat it, and then it will move to the end node.
 
 # Tools and Operations
 
@@ -22,7 +32,9 @@ Not all nodes can be connected - you can see the Nodes section for more informat
 ## Adding more nodes
 You can add more nodes by pressing the plus-shaped button at the top. This will open a window where you can choose any node by clicking on it.
 
-(**Hotkey: A**)
+**Hotkey: A**
+
+## Adding Level Nodes
 
 You can add level nodes by pressing the top leftmost icon. It will present you with all the levels you have saved locally. You can import any of them into the pack by left clicking.
 
@@ -119,7 +131,25 @@ If the player warps to a Brane count that doesn't exist in the pack, via UI mani
 This node cannot be connected to, and only one of it can exist.
 
 ## Palette node
-Changes the current palette. The palette that is chosen can be configured using the wrench tool. Note that this palette update is local to the pack (reverts once the player exits the pack) and overridable (can be changed in settings).
+When passing through this node, it will change the current palette. The palette that is chosen can be configured using the wrench tool. Note that this palette update is local to the pack (reverts once the player exits the pack) and overridable (can be changed in settings).
 
 ## End Node
 This node ends the pack and brings the player to a results page. It cannot connect to any other node.
+
+## Level Node
+The level node will make the player play a level when passed through.
+Unlike normal levels, pack levels don't have burdens or music defined - they use what you currently have.
+
+<img src="https://github.com/user-attachments/assets/0b0bfad5-38d3-45e7-a5a1-43b04ad6a0ba" />
+
+Levels can be connected to as many other nodes as there are exits.
+
+For example, the level above has 3 exits, so it can be connected to 3 nodes.
+
+Exits are automatically numbered by EV - It starts from the top-left going right and iterates on the tiles and objects row-by-row.
+(In the case where a Secret Exit is present on the same tile as a normal exit, the normal exit will get the smaller number)
+
+If you have the Judge Hammer selected, this numbering becomes visible on the level itself.
+
+Once a level is beaten, the path that will be taken is determined by the number of the exit the player took.
+
