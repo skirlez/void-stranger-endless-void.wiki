@@ -21,13 +21,15 @@ When this pack is played, it will start at the root node, then move to music (wh
 You can look around by clicking the background and dragging.
 You can also use middle mouse, which will work regardless of what your mouse is on.
 
+You can use the scroll wheel to zoom in and out as well.
+
 ## Moving nodes
 You can move nodes by left-clicking them and dragging.
 
 ## Connecting nodes
 You can connect nodes by right-clicking, dragging the connection to a second node, and releasing.
 
-Not all nodes can be connected - you can see the Nodes section for more information on this
+A connection may fail for several reasons. If it does, the node at "fault" will shake.
 
 ## Adding more nodes
 You can add more nodes by pressing the plus-shaped button at the top. This will open a window where you can choose any node by clicking on it.
