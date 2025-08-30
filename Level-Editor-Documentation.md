@@ -73,7 +73,7 @@ For most tiles and objects, what the action key performs does not require an exp
 
 ## Wall and Edge tiles
 For every wall tile, pressing the action key will bring up a menu where you may choose which variant of the wall you would like to choose.
-Edge tiles are simpler, and and will autotile around your wall tiles.
+Edge tiles are simpler, and will autotile around your wall tiles.
 
 ## Secret Exits and Memory Crystals
 For both of these objects, pressing the action key opens a window where you can set an offset using the virtual D-Pad.
