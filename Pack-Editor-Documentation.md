@@ -5,7 +5,7 @@ The pack editor allows you to connect several "nodes" together. There are 12 nod
 When playing a pack, you start at the root node and begin to traverse the pack.
 Each node does a different thing. Most nodes will perform their action and move you to the next node, though some are more complex than that.
 
-Level nodes are special because they will only traverse to the next node once you beat the level.
+Level nodes are special because they will only traverse to the next node once you beat their level.
 
 <img src="https://github.com/user-attachments/assets/f20fdd2c-728d-415e-a13d-ef334ef43b77" />
 
@@ -13,7 +13,7 @@ Here is the pack editor in its initial state. You can see 4 nodes connected:
 
 Root -> Music -> Level -> End
 
-When this pack is played, it will start at the root node, then move to music (which will play the track the node is configured to play), then move to the level node. It will stay on the level node until you beat it, and then it will move to the end node.
+When this pack is played, it will start at the root node, then move to the music node (which will play the track the node is configured to play), and then move to the level node. It will stay on the level node until you beat its level, after which it will finally move to the end node, where the pack ends.
 
 # Tools and Operations
 
@@ -113,19 +113,19 @@ More information on the [Branefuck page](https://github.com/skirlez/void-strange
 Levels have no music property in packs. Instead, you use the music node.
 When passing through this node, the selected track (which can be set using the wrench) will begin to play.
 
-The Music node is special, because it is one of two nodes that has an effect on the pack even when you aren't passing through it.
+The music node is special, because it is one of two nodes that has an effect on the pack even when you aren't passing through it.
 When you use a Bee statue with locusts, or warp by changing the Brane count in the UI, Endless Void will determine what music to play by traversing the pack backwards:
-- If it encounters two paths backwards while going back, it will stop looking, and no music will play.
+- If it encounters two paths backwards while going back, and none of them are music nodes, it will stop looking, and no music will play.
 - If it encounters a music node as the only path backwards - or one of the paths backwards is a music node - it will begin to play that music node's music.
 
 ## Brand node
-The Brand node allows you to define which brands are carvable in the pack. You can change the brand using the wrench tool. It cannot be connected to.
+The brand node allows you to define which brands are carvable in the pack. You can change the brand using the wrench tool. It cannot be connected to.
 
-The Brand node is special, because it is one of two nodes that has an effect on the pack even when you aren't passing through it.
+The brand node is special, because it is one of two nodes that has an effect on the pack even when you aren't passing through it.
 If a brand node exists anywhere in the pack, it will be possible for the player to carve that brand in a valid brand room, like the Void Lord brands in the vanilla game. If the player falls into the void after carving one of the user defined brands, they will be taken to this node.
 
-For a level to be a valid brand room, it must have a 6x6 playable area with walls surrounding it.
-You can validate that the level is a valid brand room by using the wrench on it. It will be written in plain text.
+For a level to be a valid brand room, it must have a 6x6 playable area in the center, with walls surrounding it.
+You can validate that a level is a valid brand room by using the wrench on it. It will be written in plain text.
 
 ## Out of Bounds node
 If the player warps to a Brane count that doesn't exist in the pack, via UI manipulation or Bee Statue shenanigans... They will be taken to this node. (If it doesn't exist, EV will take them to the root node).
@@ -144,15 +144,15 @@ Unlike normal levels, pack levels don't have burdens or music defined - they use
 
 <img src="https://github.com/user-attachments/assets/0b0bfad5-38d3-45e7-a5a1-43b04ad6a0ba" />
 
-Levels can be connected to as many other nodes as there are exits.
+Level nodes can be connected to as many other nodes as there are exits inside its level.
 
-For example, the level above has 3 exits, so it can be connected to 3 nodes.
+For example, the level node above can be connected up to 3 nodes, because its level has 3 exits.
 
 Exits are automatically numbered by EV - It starts from the top-left going right, and it iterates on the tiles and objects row-by-row.
 (In the case where a secret exit object is present in the same position as an exit tile, the normal exit will get the smaller number)
 
 (For secret exits, if they have an offset, it is not considered during the numbering)
 
-If you have the Judge Hammer selected, this numbering becomes visible on the level itself (like in the image above).
+If you have the Judge Hammer selected, this numbering becomes visible on the level node itself (like in the image above).
 
 Once a level is beaten, the path that will be taken is determined by the number of the exit the player took. You can use this to create non-linear packs.
