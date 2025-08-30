@@ -89,9 +89,8 @@ This node defines the level thumbnail. The first level connected to it will be t
 
 This node cannot be connected to, and only one of it can exist in the pack.
 
-
 ## Random node
-You can connect this node to several other nodes, and this node will simply take you to a random one from those connections.
+You can connect this node to several other nodes, and when passing through it, it will choose which path to take at random.
 
 ## Branefuck node
 More information on the [Branefuck page](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck)
@@ -103,13 +102,13 @@ When passing through this node, the selected track (which can be set using the w
 The Music node is special, because it is one of two nodes that has an effect on the pack even when you aren't passing through it.
 When you use a Bee statue with locusts, or warp by changing the Brane count in the UI, Endless Void will determine what music to play by traversing the pack backwards:
 - If it encounters two paths backwards while going back, it will stop looking, and no music will play.
-- If it encounters a music node as the only path - or one of the paths backwards is a music node - it will begin to play that music node's music.
+- If it encounters a music node as the only path backwards - or one of the paths backwards is a music node - it will begin to play that music node's music.
 
 ## Brand node
 The Brand node allows you to define which brands are carvable in the pack. You can change the brand using the wrench tool. It cannot be connected to.
 
 The Brand node is special, because it is one of two nodes that has an effect on the pack even when you aren't passing through it.
-If a brand node exists anywhere in the pack, it will be possible for the player to carve that brand in a valid brand room, like the Void Lord brands in the vanilla game. If the player falls into the void after carving one of the user defined brands, they will be taken to wherever the Brand node connects.
+If a brand node exists anywhere in the pack, it will be possible for the player to carve that brand in a valid brand room, like the Void Lord brands in the vanilla game. If the player falls into the void after carving one of the user defined brands, they will be taken to this node.
 
 For a level to be a valid brand room, it must have a 6x6 playable area with walls surrounding it.
 You can validate that the level is a valid brand room by using the wrench on it. It will be written in plain text.
@@ -121,8 +120,6 @@ This node cannot be connected to, and only one of it can exist.
 
 ## Palette node
 Changes the current palette. The palette that is chosen can be configured using the wrench tool. Note that this palette update is local to the pack (reverts once the player exits the pack) and overridable (can be changed in settings).
-
-This node can be connected to one other node. 
 
 ## End Node
 This node ends the pack and brings the player to a results page. It cannot connect to any other node.
