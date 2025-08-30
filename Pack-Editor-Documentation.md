@@ -135,10 +135,10 @@ This node cannot be connected to, and only one of it can exist.
 ## Palette node
 When passing through this node, it will change the current palette. The palette that is chosen can be configured using the wrench tool. Note that this palette update is local to the pack (reverts once the player exits the pack) and overridable (can be changed in settings).
 
-## End Node
+## End node
 This node ends the pack and brings the player to a results page. It cannot connect to any other node.
 
-## Level Node
+## Level node
 The level node will make the player play a level when passed through.
 Unlike normal levels, pack levels don't have burdens or music defined - they use what you currently have.
 
@@ -148,10 +148,11 @@ Levels can be connected to as many other nodes as there are exits.
 
 For example, the level above has 3 exits, so it can be connected to 3 nodes.
 
-Exits are automatically numbered by EV - It starts from the top-left going right and iterates on the tiles and objects row-by-row.
-(In the case where a Secret Exit is present on the same tile as a normal exit, the normal exit will get the smaller number)
+Exits are automatically numbered by EV - It starts from the top-left going right, and it iterates on the tiles and objects row-by-row.
+(In the case where a secret exit object is present in the same position as an exit tile, the normal exit will get the smaller number)
 
-If you have the Judge Hammer selected, this numbering becomes visible on the level itself.
+(For secret exits, if they have an offset, it is not considered during the numbering)
 
-Once a level is beaten, the path that will be taken is determined by the number of the exit the player took.
+If you have the Judge Hammer selected, this numbering becomes visible on the level itself (like in the image above).
 
+Once a level is beaten, the path that will be taken is determined by the number of the exit the player took. You can use this to create non-linear packs.
