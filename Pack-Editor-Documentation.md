@@ -7,7 +7,7 @@ Each node does a different thing. Most nodes will perform their action and move 
 
 Level nodes are special because they will only traverse to the next node once you beat their level.
 
-<img src="https://github.com/user-attachments/assets/f20fdd2c-728d-415e-a13d-ef334ef43b77" />
+<img alt="image" src="https://github.com/user-attachments/assets/947777ff-2813-4730-885b-c6431e927753" />
 
 Here is the pack editor in its initial state. You can see 4 nodes connected:
 
@@ -49,14 +49,21 @@ Clicking on a node will bring out several X-shaped buttons - Each corresponding 
 **Hotkey: W**
 
 ## Wrench
-The Wrench allows you to configure nodes.
+The Wrench allows you to configure nodes. For more information on the options that nodes have, see the Nodes section.
 
 **Hotkey: S**
 
-## Swapper Tool
-The Swapper tool allows you to swap two nodes and their connections.
+## Placechanger
+The Placechanger tool allows you to swap two nodes and their connections, and to duplicate nodes. 
+You can swap by clicking on two nodes as long as the swap is valid (e.g. you can't swap a Random node connected to two other nodes with a Redirect node, since redirect can only have one exit.)
+You can duplicate a node by clicking on it, and then holding left-click on an empty region. Does not work for nodes that you can only have one of (Root, Out of Bounds, Thumbnail)
 
 **Hotkey: D**
+
+## Undo
+Undos the last action taken.
+
+**Hotkey: CTRL+Z**
 
 ## Play tool
 The Play tool allows you to playtest your pack, starting from any node.
@@ -144,6 +151,7 @@ Unlike normal levels, pack levels don't have burdens or music defined - they use
 
 <img src="https://github.com/user-attachments/assets/0b0bfad5-38d3-45e7-a5a1-43b04ad6a0ba" />
 
+### Exits
 Level nodes can be connected to as many other nodes as there are exits inside its level.
 
 For example, the level node above can be connected up to 3 nodes, because its level has 3 exits.
@@ -156,3 +164,18 @@ Exits are automatically numbered by EV - It starts from the top-left going right
 If you have the Judge Hammer selected, this numbering becomes visible on the level node itself (like in the image above).
 
 Once a level is beaten, the path that will be taken is determined by the number of the exit the player took. You can use this to create non-linear packs.
+
+### Configuration
+The name of the level node can be changed by configuring it with the Wrench. As the in-game warning states, you should not change a level node's name if you have distributed your pack, since these names are used in the save file.
+
+The brane count of a level can also be changed using the Wrench. When connecting two level nodes, the exit node will get the other level node's brane count plus one. This is purely a convenience feature, though, as you can override it after connection.
+
+### Modifiying the level node's level
+You can seamlessly transition into the level editor from the pack editor to edit a level node's level by using the Wrench and clicking the pencil icon. Once you're done, you can leave back to the pack editor using the giant LEAVE button in the level settings window.
+
+Note that the music selection widget in here is unrelated to the level you're editing. It's so you can put on whatever music you want while editing the level.
+
+# Pack Progress
+Every time a level node is reached, Endless Void saves the player's progress to a file. This save includes all relevant game state, including persistent Branefuck memory.
+
+If you want to reset your progress outside of the pack, you will find a familiar statue next to the pack's delete button.
