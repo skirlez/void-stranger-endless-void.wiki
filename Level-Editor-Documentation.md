@@ -54,7 +54,7 @@ Undos the last action taken. Goes back up to the last 250 actions.
 Allows you to immediately playtest your level. To leave the level, you can hover your mouse in the top left corner and a back button will appear. You can also press backspace instead.
 
 ## Settings Gear
-Allows you to change the level's name, description, music, theme, and starting burdens. Also has the Save & Quit buttons.
+Allows you to change the level's name, description, music, theme, and starting burdens. Also has the Save and Quit buttons.
 
 ## Trash
 I have no idea what this one does. You should check and see.
@@ -72,8 +72,8 @@ For example: it can be used to change the direction leeches face:
 For most tiles and objects, what the action key performs does not require an explanation. This section will cover the ones that do.
 
 ## Wall and Edge tiles
-For every wall tile, pressing the action key will bring up a menu where you may choose which variant of the wall you would like to choose.
-Edge tiles are simpler, and will autotile around your wall tiles.
+For every type of wall tile, pressing the action key will bring up a menu where you may choose which variant of the wall you would like to choose.
+Edge tiles are simpler, and will autotile around your wall tiles, so the action key is not needed for them.
 
 ## Secret Exits and Memory Crystals
 For both of these objects, pressing the action key opens a window where you can set an offset using the virtual D-Pad.
@@ -81,7 +81,13 @@ The offset will make the object move by the amount you define when the level beg
 The reason for this is so you can define a level where a secret exit or crystal is located on another object, like an enemy. 
 
 ## Add Statue
-Documented on the [Branefuck page](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck).
+Pressing the action key opens a window to configure the statue's mode.
+
+In simple mode, you have an "Input" field and a "Destroy value" field.
+In each of these, you can enter the name of a global variable, and in the destroy value field you can also enter a number.
+When the input equals the destroy value, the statue will explode.
+
+BRANEFUCK mode is documented on the [Branefuck page](https://github.com/skirlez/void-stranger-endless-void/wiki/Branefuck).
 
 ## Cif Statue
 
