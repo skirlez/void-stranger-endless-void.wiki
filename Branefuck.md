@@ -65,7 +65,7 @@ Table of all functions:
 |div|Divides the first parameter with the second|2|The Quotient|No|
 |mod|Returns the modulus of the first parameter with the second|2|The Modulus|No|
 |move|Moves the add statue depending on the parameter. 0 - right, 1 - up, 2 - left, 3 - down|1|None|No|
-|instance_position|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/instance_position)|See page|Please see page|No|
+|instance_position|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/instance_position)|See page|Please see page|It Depends|
 |ds_grid_get|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/ds_grid_get)|See page|Please see page|Yes|
 
 ## Persistent and temporary memory
