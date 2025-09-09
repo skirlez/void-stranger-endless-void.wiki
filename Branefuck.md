@@ -61,12 +61,16 @@ Table of all functions:
 |Function|Description|Parameters|Returns|Can be used by Branefuck node?|
 |-|-|-|-|-|
 |show|Displays current slot value|None|None|Yes|
-|mul|Multiplies the first parameter with the second|2|The Product|No|
-|div|Divides the first parameter with the second|2|The Quotient|No|
-|mod|Returns the modulus of the first parameter with the second|2|The Modulus|No|
+|log|[Logs](https://github.com/skirlez/void-stranger-endless-void/wiki/Logging) current slot value|None|None|Yes|
+|abs|Returns the absolute value of the given parameter|1|The Absolute Value|Yes|
+|mul|Multiplies the first parameter with the second|2|The Product|Yes|
+|div|Divides the first parameter with the second|2|The Quotient|Yes|
+|mod|Returns the modulus of the first parameter with the second|2|The Modulus|Yes|
 |move|Moves the add statue depending on the parameter. 0 - right, 1 - up, 2 - left, 3 - down|1|None|No|
-|instance_position|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/instance_position)|See page|Please see page|It Depends|
+|instance_exists|Checks if any instances of an object index exist|1|1 if any exist, 0 if none exist|Yes|
+|instance_position|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/instance_position)|See page|Please see page|Yes|
 |ds_grid_get|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/ds_grid_get)|See page|Please see page|Yes|
+|set_tile|See [page](https://github.com/skirlez/void-stranger-endless-void/wiki/set_tile)|See page|None|Yes, but why|
 
 ## Persistent and temporary memory
 Branefuck code is executed every frame. In order to store information between frames, you can use persistent memory.
