@@ -1,13 +1,13 @@
 This page is about a [Branefuck](https://github.com/Skirlez/void-stranger-endless-void/wiki/Branefuck) function
 
-## `instance_position`
+## `set_tile`
 
 Parameters:
 ```bf
-[tile index][y][x]
-                ^
+[tile_index][cell_y][cell_x]
+                        ^
 ```
-This function will create the tile with the given tile index at a given location, removing any tile previously there.
+This function will create the tile matching the given tile index at a given location, removing any tile previously there.
 
 ### Tile indices
 TODO
