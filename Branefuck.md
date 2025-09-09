@@ -83,7 +83,7 @@ When `^` is executed, you go up to those slots (maintaining the current slot pos
 
 An important quirk is that both commands will copy the current slot to the new memory. Meaning `+++^` will copy that 3 value to the first persistent memory slot, and likewise `^>+++v` will copy the 3 from the second persistent memory slot to the second temporary memory slot.
 
-Persistent memory persists across frames, even through deaths. In level packs, memory is not reset until the pack is finished, and is even written to your save file.
+Persistent memory persists across frames, even through deaths. In level packs, it of course persists through all nodes, and is even written to your save file. It will only be erased after resetting your save.
 
 ## Finding variable names
 In order to use the input command `,`, you need to know the names of the variables you want to use.
