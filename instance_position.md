@@ -7,9 +7,9 @@ Parameters:
 [object index][y][x]
                   ^
 ```
-This function returns a list of all the objects belonging to an object index at position (x, y).
+This function returns a list of all the instances belonging to an object index at position (x, y).
 
 Returns:
 ```bf
-[ ][number_of_objects][first_object][second_object]...
+[ ][number_of_objects][first_instance][second_instance]...
  ^
