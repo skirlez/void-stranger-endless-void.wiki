@@ -7,6 +7,8 @@ In Endless Void:
 ## Usage
 ### Add Statues
 Each Add statue on the BRANEFUCK mode runs its Branefuck program runs every frame, with a given destroy value. Once the program returns a value that matches the destroy value, the Add statue gets destroyed.
+If the destroy value is blank, the statue will never destroy unless it errors (See the Errors section)
+
 ### Branefuck nodes
 When you reach a Branefuck node, it will execute the program set by the user. Once the program completes, it will take the path with the same number that was returned by the program. If the path returned is <= 1, it will take path 1. If the path returned is greater than the maximum, it will take the maximum path.
 
@@ -43,7 +45,7 @@ Table of all prefixes:
 |s/self/id|Add statue instance|`,s:x,`|Reads statue X position|
 |t|Temporary add statue memory|`,t:0,`|Reads slot 0 from temporary memory|
 |p|Persistent add statue memory|`,p:0,`|Reads slot 0 from persistent memory
-|(asset name)|Object index|`,obj_player,`|Reads player object index|
+|(asset name)|Asset index|`,obj_player,`|Reads player object index|
 |(object name)|Nearest object of that type|`,obj_player:y,`|Reads player Y position|
 
 ## The `#` command
@@ -167,7 +169,9 @@ With destroy value set to 1, this:
 ```
 will cause the Add statue to explode if there are less than 5 leeches.
 
-The program decrements both cells until the first cell reaches 0 (`[->-<]`).
+The first part of the program puts the leech count in the first slot, and the number 5 in the second slot.
+
+Then, the program decrements both cells until the first cell reaches 0 (`[->-<]`).
 Once it's done, it moves to the second cell, runs the sign operation on it, and returns that sign. (`>?.`).
 If the second cell was smaller than or equal to the first cell, the sign of the second cell will be either -1 or 0, and the statue won't be destroyed.
 Only if the second cell was initially bigger than the first cell, the sign will be 1, and the statue will be destroyed.
@@ -177,7 +181,16 @@ Feel free to open an issue or pull request to add more examples.
 ## Notes
 - If the program reaches the end without a `.`, it will still return the current cell. So you technically don't need it if it's at the end.
 - If the program reaches a character it doesn't know what to do with, like a `[` followed by a number like `3`, it will just skip the character.
-- If the program runs for too long (10,000 commands executed), the Add statue will be destroyed.
-- If the program reaches a loop command (`[` or `]`) that does not have a counterpart, the Add statue will be destroyed.
-- If the program reaches a `,` or `#` command that does not have a counterpart, the Add statue will be destroyed.
+
+## Errors
+
+The following cases will cause an error:
+- Program runs for too long (100,000 commands executed)
+- Program reaches a loop command (`[` or `]`) that does not have a counterpart
+- If the program reaches a `,` or `#` command that does not have a counterpart
+
+In the case of an error:
+- If the code is running from a Branefuck statue, it will be destroyed.
+- If the code is running from a Branefuck node, the pack will be exited.
+
 
