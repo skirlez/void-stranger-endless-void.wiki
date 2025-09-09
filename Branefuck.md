@@ -79,7 +79,7 @@ Persistent memory [0][0][0][0]...[0] (230 slots)
 Temporary memory [0][0][0][0]...[0] (230 slots)
 ```
 
-When `^` is executed, you go up to those slots (maintaining the current slot position, i.e. `>>>^` will have you writing at the third persistent slot). When `v` is executed, you go back down to the temporary slots.
+When `^` is executed, you go up to those slots (maintaining the current slot position, i.e. `>>>^` will have you writing at the fourth persistent slot). When `v` is executed, you go back down to the temporary slots.
 
 An important quirk is that both commands will copy the current slot to the new memory. Meaning `+++^` will copy that 3 value to the first persistent memory slot, and likewise `^>+++v` will copy the 3 from the second persistent memory slot to the second temporary memory slot.
 
