@@ -66,7 +66,7 @@ Table of all functions:
 |mul|Multiplies the first parameter with the second|2|The Product|Yes|
 |div|Divides the first parameter with the second|2|The Quotient|Yes|
 |mod|Returns the modulus of the first parameter with the second|2|The Modulus|Yes|
-|irandom|Generates a random number between 0 and the parameter (inclusive)|1|The random number|Yes|
+|irandom|Generates a random number between 0 and the parameter (inclusive)|1|The Random Number|Yes|
 |move|Moves the add statue depending on the parameter. 0 - right, 1 - up, 2 - left, 3 - down|1|None|No|
 |instance_exists|Checks if any instances of an object index exist|1|1 if any exist, 0 if none exist|Yes|
 |instance_position|See [page](https://github.com/Skirlez/void-stranger-endless-void/wiki/instance_position)|See page|Please see page|Yes|
