@@ -58,6 +58,7 @@ The Wrench allows you to configure nodes. For more information on the options th
 ## Placechanger
 The Placechanger tool allows you to swap two nodes and their connections, and to duplicate nodes. 
 You can swap by clicking on two nodes as long as the swap is valid (e.g. you can't swap a Random node connected to two other nodes with a Redirect node, since redirect can only have one exit.)
+
 You can duplicate a node by clicking on it, and then holding left-click on an empty region. Does not work for nodes that you can only have one of (Root, Out of Bounds, Thumbnail)
 
 **Hotkey: D**
