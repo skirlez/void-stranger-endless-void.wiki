@@ -53,7 +53,7 @@ The Wrench allows you to configure nodes. For more information on the options th
 
 **Hotkey: S**
 
-**Shortcut: You can also press right-click while moving a node around.**
+**Shortcut:** You can also press right-click while moving a node around.
 
 ## Placechanger
 The Placechanger tool allows you to swap two nodes and their connections, and to duplicate nodes. 
