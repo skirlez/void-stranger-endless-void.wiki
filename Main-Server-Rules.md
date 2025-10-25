@@ -1,4 +1,4 @@
-This page is about the rules for the main Void Voyager instance, hosted on http://skirlez.com:3000.
+This page is about the rules for the main Void Voyager instance, hosted on http://skirlez.com:3000/voyager.
 
 # The Rules
 1. Use Common Sense 
