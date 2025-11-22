@@ -63,6 +63,12 @@ You can duplicate a node by clicking on it, and then holding left-click on an em
 
 **Hotkey: D**
 
+
+
+![placechanger](https://github.com/user-attachments/assets/246a98bb-fed4-4860-91dc-43ed946d4456)
+
+
+
 ## Undo
 Undos the last action taken.
 
