@@ -13,5 +13,7 @@ This page is about the rules for the main Void Voyager instance, hosted on https
 
 
 ## Glitches and exploits
-You can upload a level that requires and exploit or glitch to beat, just disclose in the level description.
+You can upload a level that requires and exploit or glitch to beat, just disclose that it can't be beaten without using an exploit of some sort. Beyond that, you don't have to say *which* exploit... :)
+
+
 If/when the glitch is patched (and the mod upgrades to that version of Void Stranger), the level will have to be deleted (since it's now impossible...)
