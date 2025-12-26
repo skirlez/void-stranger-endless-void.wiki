@@ -14,7 +14,7 @@ Once you've followed these steps, you can already build and run Endless Void on 
 
 ## Merging
 
-Void Stranger is a g3man mod and it uses `frida` for CLI building. You need any version of Python 3 to run it. The first time you run `frida.py` it will create a `frida-config.ini` for you, which you must open for editing to fill all the variables.
+Void Stranger is a g3man mod and it uses `frida.py` (from the `g3man` folder) for CLI building. You need any version of Python 3 to run it. The first time you run `frida.py` it will create a `frida-config.ini` for you, which you must open for editing to fill all the variables.
 
 Once the variables have been filled, you may do
 ```
