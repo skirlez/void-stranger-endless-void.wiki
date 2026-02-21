@@ -170,7 +170,7 @@ NOTE: values suffixed with _x are between 0 and 13, values suffixed with _y are 
 ## Examples of Usage
 With destroy value set to 1, this:
 ```
-,g:leech_count,>5<
+,g:leech_count,>+5<
 [->-<]
 >?.
 ```
