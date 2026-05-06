@@ -174,6 +174,8 @@ If you have the Judge Hammer selected, this numbering becomes visible on the lev
 
 Once a level is beaten, the path that will be taken is determined by the number of the exit the player took. You can use this to create non-linear packs.
 
+If you take an exit that has no corresponding path, it will use the highest numbered path that exists. If none exist, the pack will be exited with an error.
+
 ### Configuration
 The name of the level node can be changed by configuring it with the Wrench. As the in-game warning states, you should not change a level node's name if you have distributed your pack, since these names are used in the save file.
 
