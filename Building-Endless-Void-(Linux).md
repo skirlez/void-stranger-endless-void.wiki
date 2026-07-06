@@ -2,7 +2,7 @@
 
 An Ubuntu build of GameMaker 2023.4.0.84 did use to exist - but has since been removed from GameMaker's release notes, alongside all other old Beta releases. I have it archived [here](https://github.com/Skirlez/gamemaker-ubuntu-archive/releases/tag/v2023.4.0.84).
 
-Additionally, You will need to install the libraries and programs detailed in GameMaker's [Setting Up For Ubuntu](https://gamemaker.zendesk.com/hc/en-us/articles/235186168-Setting-Up-For-Ubuntu) page.
+Additionally, You will need to install the libraries and programs detailed in GameMaker's [Setting Up For Ubuntu](https://github.com/YoYoGames/GameMaker-Bugs/wiki/Ubuntu-GMS2) page.
 
 - Install the version of GameMaker mentioned above.
 - Launch it to install the 2023.4.0.113 runtime. Note that you'll need to have an account for building to work.
