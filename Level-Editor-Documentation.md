@@ -72,13 +72,20 @@ For example: it can be used to change the direction leeches face:
 For most tiles and objects, what the action key performs does not require an explanation. This section will cover the ones that do.
 
 ## Wall and Edge tiles
-For every type of wall tile, pressing the action key will bring up a menu where you may choose which variant of the wall you would like to choose.
-Edge tiles are simpler, and will autotile around your wall tiles, so the action key is not needed for them.
+By holding left-click, wall tiles will autotile on the path you draw. To choose which wall tile to start drawing from, or for manual control, pressing the action key will bring up a menu with all the wall variants.
+
+Edge tiles are simpler, as they don't have the "in/out" effect walls do, and will autotile around your wall tiles, with no menu being available.
+For manual control, however, you Pick/Pluck them with right-click, which will preserve their sprite.
 
 ## Secret Exits and Memory Crystals
 For both of these objects, pressing the action key opens a window where you can set an offset using the virtual D-Pad.
 The offset will make the object move by the amount you define when the level begins.
 The reason for this is so you can define a level where a secret exit or crystal is located on another object, like an enemy. 
+
+## Monogram
+Pressing the action key opens a window to configure the Monogram's solution. You can press right-click to change which tile is highlighted.
+
+Be careful: Whether or not the resulting puzzle's solution is unique is NOT checked, and it's technically possible for that to happen.
 
 ## Add Statue
 Pressing the action key opens a window to configure the statue's mode.
