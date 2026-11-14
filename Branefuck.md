@@ -6,7 +6,7 @@ In Endless Void:
 
 ## Usage
 ### Add Statues
-Each Add statue on the BRANEFUCK mode runs its Branefuck program runs every frame, with a given destroy value. Once the program returns a value that matches the destroy value, the Add statue gets destroyed.
+Each Add statue on the BRANEFUCK mode runs its own Branefuck program every frame, with a given destroy value. Once the program returns a value that matches the destroy value, the Add statue gets destroyed.
 If the destroy value is blank, the statue will never destroy unless it errors (See the Errors section)
 
 ### Branefuck nodes
